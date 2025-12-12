@@ -31,3 +31,8 @@ Thumbs.db
 *.pidb
 *.svclog
 *.sqlite-journal
+
+# Videos — allow small demo clips only
+wwwroot/videos/*.mp4
+!wwwroot/videos/*-demo.mp4
+
